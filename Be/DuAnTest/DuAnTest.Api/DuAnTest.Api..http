@@ -1,0 +1,6 @@
+@DuAnTest.Api__HostAddress = http://localhost:5009
+
+GET {{DuAnTest.Api__HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

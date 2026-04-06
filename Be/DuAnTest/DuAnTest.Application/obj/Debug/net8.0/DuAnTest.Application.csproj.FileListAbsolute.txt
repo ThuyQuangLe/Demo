@@ -1,0 +1,17 @@
+D:\DuAnTest\Be\DuAnTest\DuAnTest.Application\bin\Debug\net8.0\DuAnTest.Application.deps.json
+D:\DuAnTest\Be\DuAnTest\DuAnTest.Application\bin\Debug\net8.0\DuAnTest.Application.runtimeconfig.json
+D:\DuAnTest\Be\DuAnTest\DuAnTest.Application\bin\Debug\net8.0\DuAnTest.Application.dll
+D:\DuAnTest\Be\DuAnTest\DuAnTest.Application\bin\Debug\net8.0\DuAnTest.Application.pdb
+D:\DuAnTest\Be\DuAnTest\DuAnTest.Application\obj\Debug\net8.0\DuAnTest.Application.csproj.AssemblyReference.cache
+D:\DuAnTest\Be\DuAnTest\DuAnTest.Application\obj\Debug\net8.0\DuAnTest.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\DuAnTest\Be\DuAnTest\DuAnTest.Application\obj\Debug\net8.0\DuAnTest.Application.AssemblyInfoInputs.cache
+D:\DuAnTest\Be\DuAnTest\DuAnTest.Application\obj\Debug\net8.0\DuAnTest.Application.AssemblyInfo.cs
+D:\DuAnTest\Be\DuAnTest\DuAnTest.Application\obj\Debug\net8.0\DuAnTest.Application.csproj.CoreCompileInputs.cache
+D:\DuAnTest\Be\DuAnTest\DuAnTest.Application\obj\Debug\net8.0\DuAnTest.Application.dll
+D:\DuAnTest\Be\DuAnTest\DuAnTest.Application\obj\Debug\net8.0\refint\DuAnTest.Application.dll
+D:\DuAnTest\Be\DuAnTest\DuAnTest.Application\obj\Debug\net8.0\DuAnTest.Application.pdb
+D:\DuAnTest\Be\DuAnTest\DuAnTest.Application\obj\Debug\net8.0\DuAnTest.Application.genruntimeconfig.cache
+D:\DuAnTest\Be\DuAnTest\DuAnTest.Application\obj\Debug\net8.0\ref\DuAnTest.Application.dll
+D:\DuAnTest\Be\DuAnTest\DuAnTest.Application\bin\Debug\net8.0\DuAnTest.Domain.dll
+D:\DuAnTest\Be\DuAnTest\DuAnTest.Application\bin\Debug\net8.0\DuAnTest.Domain.pdb
+D:\DuAnTest\Be\DuAnTest\DuAnTest.Application\obj\Debug\net8.0\DuAnTest.0FAF9EFD.Up2Date
